@@ -39,7 +39,7 @@ function ComplaintFlow() {
 
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/analyze",
+        "https://sevaflow-server.onrender.com/api/analyze",
         {
           description,
         }
